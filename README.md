@@ -11,7 +11,9 @@ https://roxyapi.com/mcp/astrology
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![RoxyAPI/astrology-mcp-server MCP server](https://glama.ai/mcp/servers/RoxyAPI/astrology-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/RoxyAPI/astrology-mcp-server)
 
-Point an MCP client at that URL, send your key in the `X-API-Key` header, and the agent can call <!-- BEGIN:TOOLS -->258+<!-- END:TOOLS --> tools across every RoxyAPI domain. Calculations read the NASA JPL DE440 ephemeris directly and are verified against NASA JPL Horizons. Get a key at [roxyapi.com/pricing](https://roxyapi.com/pricing).
+Point an MCP client at that URL, send your key in the `X-API-Key` header, and the agent can call <!-- BEGIN:TOOLS -->258+<!-- END:TOOLS --> tools across every RoxyAPI domain. Calculations read the NASA JPL DE440 ephemeris directly: 231 of 231 planet positions verified against NASA JPL Horizons ([benchmark](https://roxyapi.github.io/astrology-api-benchmark/)).
+
+A free daily allowance, no account needed; plans from $39 a month for every domain. Get a key at [roxyapi.com/pricing](https://roxyapi.com/pricing).
 
 ## How do I connect an AI agent to the astrology MCP server?
 
